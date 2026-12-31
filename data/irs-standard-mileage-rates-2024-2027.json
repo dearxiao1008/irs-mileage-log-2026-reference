@@ -1,0 +1,112 @@
+{
+  "dataset": "US IRS Standard Mileage Rates (2024-2027)",
+  "currency": "USD",
+  "unit": "mile",
+  "lastVerified": "2026-12-30",
+  "verifiedAgainst": "https://www.irs.gov/tax-professionals/standard-mileage-rates",
+  "sourceTool": "https://mileagelogbuilder.com/",
+  "periods": [
+    {
+      "id": "2027",
+      "taxYear": 2027,
+      "label": "Full Year 2027",
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31",
+      "ratesPerMileUsd": {
+        "business": 0.765,
+        "medical": 0.235,
+        "moving": 0.235,
+        "charity": 0.14
+      },
+      "ratesPerMileCents": {
+        "business": 76.5,
+        "medical": 23.5,
+        "moving": 23.5,
+        "charity": 14.0
+      },
+      "irsSource": "Notice 2027-2 / IR-2026-155"
+    },
+    {
+      "id": "2026-H2",
+      "taxYear": 2026,
+      "label": "2026 H2 (Jul 1 - Dec 31, 2026)",
+      "startDate": "2026-07-01",
+      "endDate": "2026-12-31",
+      "midYearAdjustment": true,
+      "ratesPerMileUsd": {
+        "business": 0.76,
+        "medical": 0.235,
+        "moving": 0.235,
+        "charity": 0.14
+      },
+      "ratesPerMileCents": {
+        "business": 76.0,
+        "medical": 23.5,
+        "moving": 23.5,
+        "charity": 14.0
+      },
+      "irsSource": "Announcement 2026-11 / Form 2106"
+    },
+    {
+      "id": "2026-H1",
+      "taxYear": 2026,
+      "label": "2026 H1 (Jan 1 - Jun 30, 2026)",
+      "startDate": "2026-01-01",
+      "endDate": "2026-06-30",
+      "midYearAdjustment": true,
+      "ratesPerMileUsd": {
+        "business": 0.725,
+        "medical": 0.205,
+        "moving": 0.205,
+        "charity": 0.14
+      },
+      "ratesPerMileCents": {
+        "business": 72.5,
+        "medical": 20.5,
+        "moving": 20.5,
+        "charity": 14.0
+      },
+      "irsSource": "Notice 2026-10 / Form 2106"
+    },
+    {
+      "id": "2025",
+      "taxYear": 2025,
+      "label": "Full Year 2025",
+      "startDate": "2025-01-01",
+      "endDate": "2025-12-31",
+      "ratesPerMileUsd": {
+        "business": 0.70,
+        "medical": 0.21,
+        "moving": 0.21,
+        "charity": 0.14
+      },
+      "ratesPerMileCents": {
+        "business": 70.0,
+        "medical": 21.0,
+        "moving": 21.0,
+        "charity": 14.0
+      },
+      "irsSource": "Rev. Proc. 2024-41"
+    },
+    {
+      "id": "2024",
+      "taxYear": 2024,
+      "label": "Full Year 2024",
+      "startDate": "2024-01-01",
+      "endDate": "2024-12-31",
+      "ratesPerMileUsd": {
+        "business": 0.67,
+        "medical": 0.21,
+        "moving": 0.21,
+        "charity": 0.14
+      },
+      "ratesPerMileCents": {
+        "business": 67.0,
+        "medical": 21.0,
+        "moving": 21.0,
+        "charity": 14.0
+      },
+      "irsSource": "Notice 2024-08"
+    }
+  ]
+}
